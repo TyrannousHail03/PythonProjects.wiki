@@ -2,15 +2,20 @@ _**Welcome to the PythonProjects wiki!**_
 
 ***
 
-_This repository is meant to house all of my small Python projects. _
 
-As of now, the released programs are:
+This repository is meant to house all of my small Python projects.
+
+
+_As of now, the released programs are:_
 1. 6 Function Trig Calculator
 2. Dog Age Calculator
 3. HW Question Counter
 4. Python 3.6 GCD and LCM  Calculator
 
+
+
 _Other projects that are in the works are:_
+
 1. Mortgage Calculator
 2. Fibonacci Sequence Generator
 3. Prime Factorization Calculator
