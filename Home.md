@@ -2,7 +2,7 @@ _**Welcome to the PythonProjects wiki!**_
 
 ***
 
-This repository is meant to house all of my small Python projects. 
+_This repository is meant to house all of my small Python projects. _
 
 As of now, the released programs are:
 1. 6 Function Trig Calculator
@@ -10,7 +10,7 @@ As of now, the released programs are:
 3. HW Question Counter
 4. Python 3.6 GCD and LCM  Calculator
 
-Other projects that are in the works are:
+_Other projects that are in the works are:_
 1. Mortgage Calculator
 2. Fibonacci Sequence Generator
 3. Prime Factorization Calculator
